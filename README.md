@@ -33,7 +33,7 @@ The repository will be updated with learning notes and practical examples as I o
 
 ## Certificate
 
-See [`certificate/mohammad-sakibul-hasan-certificate.pdf`](certificate/certificate.pdf).
+[See My Certificate (PDF)](certificate/mohammad-sakibul-hasan-certificate.pdf)
 
 ---
 
